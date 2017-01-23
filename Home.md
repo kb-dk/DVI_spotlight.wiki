@@ -29,13 +29,13 @@ How to make an exhibition using Spotlight (A manual for curators at the Royal li
 
  Have you thought about the exhibit text you will write? It is best to draft in advance, and this is something you can get started on in cases where the content is in the process of being added to the COP.
 ## Content & Metadata
-	Is your exhibit content in the COP? Has all of the metadata been added to the items in the COP? These tasks often represent a significant time investment, and need to be planned and scheduled ahead of time.
-	You are required to provide information about your data in the COP prior to start your exhibition; otherwise, you should add them manually.
+* Is your exhibit content in the COP? Has all of the metadata been added to the items in the COP? These tasks often represent a significant time investment, and need to be planned and scheduled ahead of time.
+* You are required to provide information about your data in the COP prior to start your exhibition; otherwise, you should add them manually.
 ## Planning & Scheduling
 As you are planning your exhibit, think about when you would like to publish. The timeline to complete your exhibit will depend on a number of variables including:
-	Is your content in the process of being added to the COP, but not there yet,
-	The time it takes you to build your exhibit pages, and
-	Review of your content by a member of the Spotlight service team is preferred prior to publishing.
+* Is your content in the process of being added to the COP, but not there yet,
+* The time it takes you to build your exhibit pages, and
+* Review of your content by a member of the Spotlight service team is preferred prior to publishing.
 ## Start navigating your Exhibit
 The Dashboard page is the main menu for accessing the options available to you as a Spotlight exhibit curator. You can return to the Dashboard at any time by clicking on your email address on the upper right hand side of the screen, then selecting Dashboard.
  
